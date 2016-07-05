@@ -1,3 +1,3 @@
-- [introduction]()
-- java 8
+- [Introduction]()
+- Java8
   - [Optional](https://github.com/LeoHoFly/JavaFeature/wiki/Optional)
