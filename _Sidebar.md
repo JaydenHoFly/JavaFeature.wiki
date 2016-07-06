@@ -1,3 +1,4 @@
 - [Introduction]()
 - Java8
   - [Optional](https://github.com/LeoHoFly/JavaFeature/wiki/Optional)
+  - [Lambda Expressions](https://github.com/JaydenHoFly/JavaFeature/wiki/Lambda-Expressions)
