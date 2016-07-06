@@ -34,11 +34,11 @@
         }
         ```
     - 语法
-        - Lambda表达式只适用于只含有一个抽象方法的接口或者抽象类
-        - Lambda表达式的结构：(Type params) -> {block}，整个表达式代表的是“接口或抽象类（后面统称接口）”的“实现类”；params代表这个接口中的抽象方法的形参；Type代表形参的类型，可以省略；block代表“接口中抽象方法”的实现，具体请看下面的例子；
+        - Lambda表达式只适用于只含有一个方法的接口
+        - Lambda表达式的结构：(Type params) -> {block}，整个表达式代表的是“接口的实现类”；params代表这个“接口中的方法的形参”；Type代表“形参的类型”，可以省略；block代表“接口中方法的实现“，具体请看下面的例子；
         
         ```
-           public interface ISyntax {//Lambda表达式只适用于只含有一个抽象方法的接口或者抽象类
+           public interface ISyntax {//Lambda表达式只适用于只含有一个方法的接口
             int getInt(int i);
         }
     
