@@ -1,1 +1,7 @@
-Welcome to the JavaFeature wiki!
+# Welcome to the JavaFeature wiki!
+
+- 写博客只为一个能够养成好的习惯，时刻总结自己学过的东西，提高自己的表达能力；
+
+- 本猿能力有限，写的东西会有一些理解不当的地方，希望大家能及时指出我的问题，谢谢；
+
+- 想到新的再写吧，加油！！！
